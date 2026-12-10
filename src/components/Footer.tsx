@@ -46,8 +46,8 @@ export default function Footer() {
               <p>{a.text}</p>
             </div>
           ))}
-          <p><a href={`tel:${info.phone}`} className="hover:text-white">{info.phone}</a></p>
-          <p><a href={`mailto:${info.email}`} className="hover:text-white">{info.email}</a></p>
+          {/* <p><a href={`tel:${info.phone}`} className="hover:text-white">{info.phone}</a></p>
+          <p><a href={`mailto:${info.email}`} className="hover:text-white">{info.email}</a></p> */}
         </address>
         </div>
       </div>

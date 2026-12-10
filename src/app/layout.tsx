@@ -24,8 +24,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "Organization",
     name: config.name,
     url: config.url,
-    telephone: config.phone,
-    email: config.email,
+    // telephone: config.phone,
+    // email: config.email,
     address: { "@type": "PostalAddress", streetAddress: config.address },
   };
   return (
