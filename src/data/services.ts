@@ -1,7 +1,7 @@
 export const services = [
   { title: "Exports & Aeronatical Metal Solution", text: "Supplying precision-engineered metal components and materials for aerospace applications, focusing on quality, durability, and industry specifications.", image: "/images/gaerospace.png" },
-  { title: "Antiques", text: "Offering distinctive antique sourcing and trading solutions, connecting collectors and businesses with unique pieces that celebrate history, authenticity, and timeless craftsmanship.", image: "/images/antiques.JPEG" },
-  { title: "Precision Metal Processing", text: "Advanced metal cutting, shaping, and processing services that ensure accurate dimensions, consistent quality, and excellent finishing.", image: "/images/pmetal.JPEG" },
+  { title: "Antiques", text: "Offering distinctive antique sourcing and trading solutions, connecting collectors and businesses with unique pieces that celebrate history, authenticity, and timeless craftsmanship.", image: "/images/antiques.jpeg" },
+  { title: "Precision Metal Processing", text: "Advanced metal cutting, shaping, and processing services that ensure accurate dimensions, consistent quality, and excellent finishing.", image: "/images/pmetal.jpeg" },
   { title: "Metal Fabrication & Engineering", text: "Delivering customized metal fabrication and engineering solutions with precision workmanship for industrial and commercial applications.", image: "/images/mfabric.jpeg" },
   { title: "Radition Safety and Protection", text: "Delivering effective radiation protection solutions through advanced shielding systems, safety monitoring, and compliance-focused practices to ensure safer working environments and reliable protection.", image: "/images/rsafety.png" }
 ];
@@ -42,7 +42,7 @@ export const serviceDetails = [
     slug: "Antiques",
     title: "Antiques",
     intro: "Offering distinctive antique sourcing and trading solutions, connecting collectors and businesses with unique pieces that celebrate history, authenticity, and timeless craftsmanship.",
-    image: "/images/antiques.JPEG",
+    image: "/images/antiques.jpeg",
   },
 
 
@@ -50,7 +50,7 @@ export const serviceDetails = [
     slug: "Precision",
     title: "Precision Metal Processing",
     intro: "Advanced metal cutting, shaping, and processing services that ensure accurate dimensions, consistent quality, and excellent finishing.",
-    image: "/images/pmetal.JPEG",
+    image: "/images/pmetal.jpeg",
   },
 
   {
